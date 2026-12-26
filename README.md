@@ -77,6 +77,8 @@
 总结:
 ![alt text](blogaccess/image2.png)
 
+对了，翻了一下十二月九日的历史文献，本人可能具有一定程度的未来视能力。
+
 ![alt text](blogaccess/Screenshot_2026-12-26-01-13-51-707_com.twitter.android-edit(1).jpg)
 
 我后面也许会建一个自己的个人博客，把我之前3个视频文字稿给搬过来。或者说再出一个文章探讨到底什么是开源精神、以及为什么不能无脑反也不能无脑吹AI。
