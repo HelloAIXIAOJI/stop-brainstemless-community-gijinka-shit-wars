@@ -70,6 +70,8 @@
 
 ![alt text](blogaccess/1798212277596_d.jpg)
 
+![alt text](blogaccess/image.png)
+
 行了各位别浪费迪普斯克官方免费算力了，也别再互相画鬼图融地沟油了各位小孩子们，依次执行面部表皮清洁、牙釉质机械刷洗、彻底断开移动互联网连接并进入由[松果体分泌褪黑素](https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%9C%A0)主导的[非快速眼动睡眠周期](https://zh.wikipedia.org/wiki/%E7%86%AC%E5%A4%9C)吧！本来老子压根懒得碰这摊浑水，结果一看到你们拿开源精神当挡箭牌我直接原地绷不住，说穿了整场闹剧就是两个圈子里那一小撮彻底丧失理智的饭圈毒瘤把绝大多数正常人当背景板绑架了。
 
 [笔电男大](https://zh.wikipedia.org/wiki/%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91)给一只蓝色虎鲸套上女仆装，既成不了知识产权法祖师爷，也成不了什么互联网圣战。[This is so dumb！](https://github.com/HelloAIXIAOJI/stop-brainstemless-community-gijinka-shit-wars/issues)
