@@ -2,44 +2,42 @@
 
 本规范定义以下品牌标识的授权范围、使用条件与例外情形：
 
-| 品牌层级 | 名称 | 适用文件 | 定位 |
-| :--- | :--- | :--- | :--- |
-| **母品牌** | **Free Character Movement（FCM，自由角色运动）** | `FCM.svg`、`FCM-Full.svg` | 面向一切自由原创角色、吉祥物、看板娘与虚拟形象 |
-| **拟人分支** | **Free Gijinka Movement（FGM，自由拟人运动）** | `FGM.svg`、`FGM-Full.svg` | `FCM` 旗下专注于自由拟人形象的分支企划 |
-
-> **授权边界说明**：本目录下其余图形资产（`OND-Maid-Anonymous.svg`、`Orca.svg`、`Orca-Head.svg`）**不受本规范限制**，它们采用 **[CC BY 4.0](LICENSE-CC-BY-4.0)** 许可发布；根目录 `OND/` 下的蓝色虎鲸女仆立绘及提示词采用 **[CC0 1.0 Universal](../OND/LICENSE)** 奉献至公有领域。
+| 名称 | 适用文件 | 作者 |
+| :--- | :--- | :--- |
+| **Free Character Movement（FCM，自由角色运动）** | `FCM.svg`、`FCM-Full.svg` | Yang Borui（杨博睿、HelloAIXIAOJI、Roko、AIXIAOJI） |
+| **Free Gijinka Movement（FGM，自由拟人运动）** | `FGM.svg`、`FGM-Full.svg` | Yang Borui（杨博睿、HelloAIXIAOJI、Roko、AIXIAOJI） |
 
 ---
 
 ## 一、正式使用条件（作为项目徽章 / 标识）
 
-只有在**同时满足以下两项条件**时，方可将 `FCM` / `FGM` 标识用于你的形象、作品、仓库或项目：
+只有在同时满足以下两项条件时，方可将 `FCM` / `FGM` 标识用于你的形象、作品、仓库或项目：
 
 ### 1. 拥有满足“四大自由”的企划形象
 
-你的项目或作品须包含一个独立创作或生成（不抄袭、不描摹他人受保护的具体表达）且完整满足以下 **Free Character / Gijinka Four Freedoms**（致敬 FSF 自由软件四大自由 0/1/2/3）的形象：
+你的项目或作品须包含一个独立创作或生成（不抄袭、不描摹他人受保护的具体表达）且完整满足以下 **Free Character / Gijinka Four Freedoms** 的形象：
 
-- **自由 0（任意使用）**：任何人均可出于**任何合法目的**使用该形象，**不得限制商业用途**（禁止 `NC`）。
+- **自由 0（任意使用）**：任何人均可出于**任何合法目的**使用该形象，**不得限制商业用途**（例如，NC 不符合。）。
 - **自由 1（获取与研究）**：公开必要的设定/创作依据（如源文件、设定文档；若为 AI 生成，则提供完整提示词与基础生成记录），使他人能够学习与研究其构成方式。
 - **自由 2（自由再分发）**：允许任何人**自由复制与再分发**该形象。
-- **自由 3（自由再演绎与分发衍生版）**：允许任何人**自由修改、重绘、再演绎**该形象并分发衍生版本（**禁止 `ND`**；允许采用相同方式共享 / Copyleft 条款）。
+- **自由 3（自由再演绎与分发衍生版）**：允许任何人**自由修改、重绘、再演绎**该形象并分发衍生版本（1.例如，ND 不符合。2.允许采用相同方式共享 / Copyleft 条款，例如，SA符合。）。
 
 | 类别 | 常见许可协议示例 |
 | :--- | :--- |
 | **符合条件** | `CC0 1.0`、`CC BY 4.0`、`CC BY-SA 4.0` 及同等自由度的公共领域 / 自由文化许可 |
 | **不符合条件** | `CC BY-NC-*`（违反自由 0）、`CC BY-ND-*`（违反自由 3）、`CC BY-NC-ND-*` 及任何禁止商用或禁止演绎的专有条款 |
 
-> 仅在形象符合 `FGM`（拟人分支）定位时建议使用 `FGM.svg` / `FGM-Full.svg`；更广义的原创自由角色均可使用母品牌 `FCM.svg` / `FCM-Full.svg`。
-
 ### 2. 显著署名
 
-在作品、页面、仓库 README 或发布说明的**显著位置**标明 Logo 作者署名：
+使用logo时，需在作品、页面、仓库 README 或发布说明的**显著位置**标明 Logo 作者署名，例如：
 
 ```text
-Logo by HelloAIXIAOJI (Yang Borui)
+xxx Logo by HelloAIXIAOJI (Yang Borui)
+xxx Logo by Yang Borui
+xxx Logo by AIXIAOJI
+xxx Logo by xxx
+...
 ```
-
-（标明 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 任一即可。）
 
 ---
 
@@ -47,7 +45,7 @@ Logo by HelloAIXIAOJI (Yang Borui)
 
 如果你并非将 `FCM` / `FGM` 标识作为自己角色或项目的徽章、认证或背书标志，而只是出于**新闻报道、科普讲解、评论分析、百科词条或事实陈述视频**等目的客观提及或介绍本运动，则**无需拥有或贡献企划形象**，可直接展示上述标识，前提是：
 
-1. **显著署名**：标明 Logo 作者 / 来源为 **`HelloAIXIAOJI`** 或 **`Yang Borui`**；
+1. **显著署名**：标明 Logo 作者；
 2. **不得误导**：不得以任何方式暗示你的作品、言论或立场已获得 `FCM` / `FGM` 或原作者的官方认证、授权或背书。
 
 ---
