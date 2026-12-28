@@ -1,9 +1,11 @@
 # FGM Logo & 标识使用规范
 
-本规范适用于以下两个 **Free Gijinka Movement（FGM）** 运动标识：
+本规范适用于 **Free Character Movement（FCM，母品牌 / 自由角色运动）** 及其拟人分支 **Free Gijinka Movement（FGM，自由拟人运动）** 的以下四个标识：
 
 - `FGM.svg`
 - `FGM-Full.svg`
+- `FCM.svg`
+- `FCM-Full.svg`
 
 > 注：`OND-Maid-Anonymous.svg`、`Orca.svg`、`Orca-Head.svg` **不受本规范限制**，它们采用 **[CC BY 4.0](LICENSE-CC-BY-4.0)** 许可协议发布。
 

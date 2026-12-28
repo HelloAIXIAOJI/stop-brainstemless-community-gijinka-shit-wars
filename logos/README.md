@@ -11,8 +11,10 @@
 | `OND-Maid-Anonymous.svg` | <img src="OND-Maid-Anonymous.svg" height="96" alt="OND Maid Anonymous"> | **[CC BY 4.0](LICENSE-CC-BY-4.0)** | 在**显著位置**标明 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 即可自由使用、修改、二创与商用 |
 | `Orca.svg` | <img src="Orca.svg" height="80" alt="Orca"> | **[CC BY 4.0](LICENSE-CC-BY-4.0)** | 同上 |
 | `Orca-Head.svg` | <img src="Orca-Head.svg" height="88" alt="Orca Head"> | **[CC BY 4.0](LICENSE-CC-BY-4.0)** | 同上 |
-| `FGM.svg` | <img src="FGM.svg" height="72" alt="FGM"> | **[FGM 标识使用规范](TRADEMARK.md)** | 须**拥有一个属于 FGM 企划的自由拟人形象**，且在**显著位置**标明 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用 |
-| `FGM-Full.svg` | <img src="FGM-Full.svg" height="56" alt="Free Gijinka Movement"> | **[FGM 标识使用规范](TRADEMARK.md)** | 同上 |
+| `FGM.svg` | <img src="FGM.svg" height="72" alt="FGM"> | **[FGM / FCM 标识使用规范](TRADEMARK.md)** | 须**拥有一个满足四大自由的企划形象**（指示性引用除外），且在**显著位置**标明 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用 |
+| `FGM-Full.svg` | <img src="FGM-Full.svg" height="56" alt="Free Gijinka Movement"> | **[FGM / FCM 标识使用规范](TRADEMARK.md)** | 同上 |
+| `FCM.svg` | <img src="FCM.svg" height="72" alt="FCM"> | **[FGM / FCM 标识使用规范](TRADEMARK.md)** | 母品牌 `Free Character Movement` 标识；须**拥有一个满足四大自由的企划形象**（指示性引用除外），且在**显著位置**标明 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用 |
+| `FCM-Full.svg` | <img src="FCM-Full.svg" height="56" alt="Free Character Movement"> | **[FGM / FCM 标识使用规范](TRADEMARK.md)** | 同上 |
 
 ## 品牌色参考
 
