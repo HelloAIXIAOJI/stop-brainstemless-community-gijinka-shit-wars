@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4100 400" width="4100" height="400" role="img" aria-labelledby="name">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4064 400" width="4064" height="400" role="img" aria-labelledby="name">
 <title id="name">Free Character Movement</title>
 <g fill="#AC1823">
 <g id="Free" transform="translate(0 0)">
@@ -11,7 +11,7 @@
 <g id="Character" transform="translate(530 0)">
 <path id="C" fill-rule="evenodd" d="M817 13C639 33 448 -9 300 143C180 267 204 386 328 386C407 386 492 339 543 273L518 258C472 308 402 334 351 325C269 310 380 145 516 91C616 51 734 57 817 13Z
 M729 33C596 50 474 33 341 143C234 232 207 366 332 366C399 366 469 329 511 282C451 332 395 352 343 346C236 334 315 212 371 159C480 56 633 52 729 33Z"/>
-<g fill-rule="evenodd" transform="translate(44 162) skewX(-14.93)">
+<g fill-rule="evenodd" transform="translate(8 162) skewX(-14.93)">
 <path transform="translate(596 0)" d="M0 0H42V65H106V0H148V165H106V99H42V165H0Z"/>
 <path transform="translate(761 0)" d="M0 165L61 0H112L172 165H128L117 132H54L43 165ZM65 99H106L86 38Z"/>
 <path transform="translate(946 0)" d="M0 0H92Q145 0 145 52Q145 91 110 103L150 165H101L67 109H42V165H0ZM42 34V76H85Q103 76 103 55Q103 34 84 34Z"/>
@@ -21,7 +21,7 @@ M729 33C596 50 474 33 341 143C234 232 207 366 332 366C399 366 469 329 511 282C45
 <path transform="translate(1591 0)" d="M132 0L111 34H49Q42 34 42 42V66H122L104 99H42V123Q42 131 50 131H132L111 165H33Q0 165 0 132V34Q0 0 34 0Z"/>
 <path transform="translate(1742 0)" d="M0 0H92Q145 0 145 52Q145 91 110 103L150 165H101L67 109H42V165H0ZM42 34V76H85Q103 76 103 55Q103 34 84 34Z"/>
 </g></g>
-<g id="Movement" transform="translate(1900 0)">
+<g id="Movement" transform="translate(1864 0)">
 <path id="M" d="M609 327L675 79H740L775 222L891 79H985L919 327H850L892 169L765 319H737L696 169L654 327Z"/>
 <g fill-rule="evenodd" transform="translate(44 162) skewX(-14.93)">
 <path transform="translate(945 0)" d="M82 -3C141 -3 164 20 164 82C164 144 141 168 82 168C23 168 0 144 0 82C0 20 23 -3 82 -3ZM82 33C50 33 43 43 43 82C43 121 50 132 82 132C114 132 121 121 121 82C121 43 114 33 82 33Z"/>
