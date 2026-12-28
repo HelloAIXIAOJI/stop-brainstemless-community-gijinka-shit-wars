@@ -121,7 +121,7 @@ B 站 UP 主 **`星落落_OI`** 未经鹰角和约 100 位画师同意，直接�
 顺带一提，本项目 **[`logos/`](logos/)** 目录下还备好了配套的矢量 Logo 与图形资产，采用双轨授权：
 
 - **`OND-Maid-Anonymous.svg`、`Orca.svg`、`Orca-Head.svg`**：采用 **[CC BY 4.0](logos/LICENSE-CC-BY-4.0)**，只需在显著位置署名 **`HelloAIXIAOJI`** 或 **`Yang Borui`**，即可自由使用、修改、二创与商用；
-- **`FGM.svg`、`FGM-Full.svg`**：按 **[FGM 标识使用规范](logos/TRADEMARK.md)** 授权，须**拥有一个满足“自由拟人四大自由”（自由 0/1/2/3：不限商用、可研究、可再分发、可再演绎，即禁 `NC` 且禁 `ND`）的 FGM 企划形象**，且在显著位置署名 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用。
+- **`FGM.svg`、`FGM-Full.svg`**：按 **[FGM 标识使用规范](logos/TRADEMARK.md)** 授权，须**拥有一个满足“自由拟人四大自由”（自由 0/1/2/3：不限商用、可研究、可再分发、可再演绎，即禁 `NC` 且禁 `ND`）的 FGM 企划形象**，且使用 FGM Logo 时在显著位置署名 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用。
 
 > “如果说有什么东西值得回报，那就是社会贡献；创造力只有当整个社会都能自由使用其成果时，才算得上是社会贡献。”
 > —— Richard Stallman，《[GNU 宣言](https://www.gnu.org/gnu/manifesto.html)》（1985）
