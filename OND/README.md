@@ -6,7 +6,7 @@
 
 ## 源代码
 
-- 平台 / 模型：ChatGPT Plus (`image 2.6`)
+- 平台 / 模型：ChatGPT Plus (image 2.6)
 - 生成耗时：46 秒
 - 参考图：无
 - 完整提示词：
