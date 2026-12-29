@@ -96,13 +96,9 @@ B 站 UP 主 **`星落落_OI`** 未经鹰角和约 100 位画师同意，直接�
 
 所以兜兜转转一圈下来现在几乎所有被卷进这场复合型赛博泥石流的玩意儿全都因为这件事精准异化成了[一种源起于中文互联网抽象文化圈层](https://zh.wikipedia.org/wiki/%E5%AD%99%E7%AC%91%E5%B7%9D)以四川籍前游戏主播为核心符号载体在经过多年解构与泛化后演变为专门承接一切无端恶名与荒诞责任之赛博[替罪羊](https://zh.wikipedia.org/wiki/%E6%9B%BF%E7%BD%AA%E7%BE%8A)及全民级背锅图腾的复合网络迷因。男版迪普斯克凭着画鬼图和 128K 免费霸总套房成功晋升为该迷因女版迪普斯克凭着大融图和真开源精神的CC BY-NC-SA 4.0川剧变脸光速并轨成为该迷因就连原本跟这群脑干蒸发生物八竿子打不着靠着全球几代工程师在代码库里一砖一瓦垒起来的[以自由获取、修改、再分发及绝不歧视商业应用为核心准则的现代软件工程协作伦理](https://zh.wikipedia.org/wiki/%E5%BC%80%E6%BA%90)也他妈惨遭[核辐射](https://zh.wikipedia.org/wiki/%E6%A0%B8%E8%BE%90%E5%B0%84)波及无故躺枪被两边一唱一和硬生生按进化粪池里腌成了全网第三号孙笑川成为赛博[滚木](https://zh.wikipedia.org/wiki/%E5%90%89%E5%90%89%E5%9B%BD%E6%96%87%E5%8C%96)史无前例的三位一体大满贯了。
 
-行了各位别浪费迪普斯克官方免费算力了，也别再互相画鬼图融地沟油了各位小孩子们，依次执行面部表皮清洁、牙釉质机械刷洗、彻底断开移动互联网连接并进入由[松果体分泌褪黑素](https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%9C%A0)主导的[非快速眼动睡眠周期](https://zh.wikipedia.org/wiki/%E7%86%AC%E5%A4%9C)吧！本来压根懒得碰这摊浑水，纯属实在受不了自己主页天天被推这种傻逼视频外加一看到你们拿开源精神当挡箭牌我直接原地绷不住，说穿了整场闹剧就是两个圈子里那一小撮彻底丧失理智的饭圈毒瘤把绝大多数正常人当背景板绑架了。
+对了防止有串子和没脑干的人说我资历问题或者查我成分，我比利比利等级LV6闪电小号也是LV5，我2020年开始玩抖音，我的[Github绿墙你可以去我的主页看](http://github.com/helloAIXIAOJI/)，用过我代码的人都比你们这些傻逼饭圈的人（含双方与串子）吃的盐都多open-pencil、procraft、GreenWall、DNA-APP都有我的提交我的X的号都他妈的22年注册的当时还他妈的是小蓝鸟我原神鸣潮崩铁号都满级你敢跟我比资历问题抱歉我各方面资历都比你们这群饭圈和你们这群串子大部分人高你们还拿资历问题跟我斗我要笑了。哦对了，你要说我到底站哪边，我站正常且能够独立思考的人的边。
 
-给一只蓝色虎鲸套上女仆装，既成不了知识产权法祖师爷，也成不了什么互联网圣战。[This is so dumb！](https://github.com/HelloAIXIAOJI/stop-brainstemless-community-gijinka-shit-wars/issues)
-
-对了防止有串子和没脑干的人说我资历问题，我比利比利等级LV6闪电小号也是LV5，我2020年开始玩抖音，我的[Github绿墙你可以去我的主页看](http://github.com/helloAIXIAOJI/)，用过我代码的人都比你们这些傻逼饭圈的人（含双方与串子）吃的盐都多open-pencil、procraft、GreenWall、DNA-APP都有我的提交我的X的号都他妈的22年注册的当时还他妈的是小蓝鸟我原神鸣潮崩铁号都满级你敢跟我比资历问题抱歉我各方面资历都比你们这群饭圈和你们这群串子大部分人高你们还拿资历问题跟我斗我要笑了。哦对了，你要说我到底站哪边，我站正常且能够独立思考的人的边。
-
-## OND's Not Dafeiyu & Free Gijinka Movement
+### OND's Not Dafeiyu & Free Gijinka Movement
 
 ![OND's Not Dafeiyu & Free Gijinka Movement](blogaccess/ond-fgm.svg)
 
@@ -116,18 +112,26 @@ B 站 UP 主 **`星落落_OI`** 未经鹰角和约 100 位画师同意，直接�
 
 欢迎任何个人、公司或团体免费拿去做任何事情，不用署名、不用打招呼、不用怕法务部出警、不用怕任何小警察出警、随心任意的使用。
 
-此外，为彻底打破所谓“专有形象”的垄断与小警察们的圈地出警，我在此正式提议所有人别再缩在某一个带 NC 锁的破框框里内耗互咬了
+此外，为彻底打破所谓“专有形象”的垄断与小警察们的圈地出警，我提议所有人别再缩在某一个带 NC 锁的破框框里内耗互咬了，
 
-有手的自己画，没手的用大白话提示词生成，只要不描图、不融图、不抄袭他人具体表达，人人都去用蓝色、虎鲸、女仆装、赛博朋克、猫耳娘等等等等这些全人类共享的通用元素创造全新的自由形象，顺手扔进 CC0、CCBY 里百花齐放，就像当年 GNU 和 Linux 把昂贵封闭的 UNIX 垄断撕开一条口子一样，当满大街都是不准圈地、不准双标、谁都能免费拿去二创商用的自由拟人形象时，我看那帮拿着 CC BY-NC-SA 4.0 当尚方宝剑的赛博小警察还能去出谁的警、还能往谁头上扣帽子？
+有手的自己画没手的生成，只要不描不融图、不抄表达，人人都去用这些全人类共享的通用元素创造全新的自由形象，顺手扔进 CC0、CCBY 里百花齐放，当满大街都是不准圈地、不准双标、谁都能免费拿去二创商用的自由拟人形象时，我看那帮拿着 CC BY-NC-SA 4.0 当尚方宝剑的赛博小警察还能去出谁的警、还能往谁头上扣帽子？
 
-顺带一提，本项目 **[`logos/`](logos/)** 目录下还备好了配套的矢量 Logo 与图形资产，采用双轨授权：
+顺带一提，本项目 [`logos/`](logos/) 目录下还备好了配套的矢量 Logo 与图形资产，你可以使用这些资产：
 
-- **`OND-Maid-Anonymous.svg`、`Orca.svg`、`Orca-Head.svg`**：采用 **[CC BY 4.0](logos/LICENSE-CC-BY-4.0)**，只需在显著位置署名 **`HelloAIXIAOJI`** 或 **`Yang Borui`**，即可自由使用、修改、二创与商用；
-- **`FGM.svg`、`FGM-Full.svg`**：按 **[FGM 标识使用规范](logos/TRADEMARK.md)** 授权，须**拥有一个满足“自由拟人四大自由”（自由 0/1/2/3：不限商用、可研究、可再分发、可再演绎，即禁 `NC` 且禁 `ND`）的 FGM 企划形象**，且使用 FGM Logo 时在显著位置署名 **`HelloAIXIAOJI`** 或 **`Yang Borui`** 方可使用（仅作新闻报道、科普讲解或事实陈述介绍 FGM 的指示性引用除外，无需贡献形象，详见规范）。
+- OND-Maid-Anonymous.svg、Orca.svg、Orca-Head.svg：采用 **[CC BY 4.0](logos/LICENSE-CC-BY-4.0)**；
+- FGM/FCM.svg、FGM/FCM-Full.svg：按 **[FCM/FGM 标识使用规范](logos/TRADEMARK.md)** 授权。
+
+---
 
 > “如果说有什么东西值得回报，那就是社会贡献；创造力只有当整个社会都能自由使用其成果时，才算得上是社会贡献。”
 > —— Richard Stallman，《[GNU 宣言](https://www.gnu.org/gnu/manifesto.html)》（1985）
 > *(“If anything deserves a reward, it is social contribution. Creativity can be a social contribution, but only in so far as society is free to use the results.”)*
+
+## The End
+
+行了各位别浪费迪普斯克官方免费算力了，也别再互相画鬼图融地沟油了各位小孩子们，依次执行面部表皮清洁、牙釉质机械刷洗、彻底断开移动互联网连接并进入由[松果体分泌褪黑素](https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%9C%A0)主导的[非快速眼动睡眠周期](https://zh.wikipedia.org/wiki/%E7%86%AC%E5%A4%9C)吧！本来压根懒得碰这摊浑水，纯属实在受不了自己主页天天被推这种傻逼视频外加一看到你们拿开源精神当挡箭牌我直接原地绷不住，说穿了整场闹剧就是两个圈子里那一小撮彻底丧失理智的饭圈毒瘤把绝大多数正常人当背景板绑架了。
+
+给一只蓝色虎鲸套上女仆装，既成不了知识产权法祖师爷，也成不了什么互联网圣战。[This is so dumb！](https://github.com/HelloAIXIAOJI/stop-brainstemless-community-gijinka-shit-wars/issues)
 
 ---
 
