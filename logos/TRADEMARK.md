@@ -27,6 +27,8 @@
 | **符合条件** | CC0 1.0、CC BY 4.0、CC BY-SA 4.0 及同等自由度的公共领域 / 自由文化许可 |
 | **不符合条件** | CC BY-NC-*（违反自由 0）、CC BY-ND-*（违反自由 3）、CC BY-NC-ND-* 及任何禁止商用或禁止演绎的专有条款 |
 
+> 参考标准：Creative Commons 官方 [《Understanding Free Cultural Works》](https://creativecommons.org/public-domain/freeworks/)（仅 CC0、CC BY、CC BY-SA 获认作为自由文化作品许可，不含 NC 与 ND）。
+
 ### 2. 显著署名
 
 使用logo时，需在作品、页面、仓库 README 或发布说明的**显著位置**标明 Logo 作者署名，例如：
